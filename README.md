@@ -1,16 +1,21 @@
-<<<<<<< HEAD
-# React + Vite
+Weather Now is a simple and responsive web application that shows real-time weather information of any city using the Open-Meteo API.
+It displays temperature, humidity, wind speed, visibility and condition-based animations (like day and night mode).
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+FEATURES
+-------
 
-Currently, two official plugins are available:
+-> Search weather by city name
+-> Displays current temperature, humidity, wind speed, visibility, and more
+-> Automatically adjusts background for day and night
+-> Displays weather condition
+-> Responsive UI with Tailwind CSS
+-> Plays relevant sound effects for rain, snow, and thunderstorm
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Technologies Used
+-----------------
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# Weather-Now
->>>>>>> caf4b59f575a5387a9cee8a276aa776e00e6fa06
+React (with Hooks)
+Tailwind CSS for styling
+Open-Meteo API for weather data
+Howler.js for sound effects
+Nominatim OpenStreetMap API for location search
